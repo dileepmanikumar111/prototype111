@@ -1,0 +1,6 @@
+{
+  "name": "RESQNET – Autonomous Emergency Response & Supply Chain Logistics Swarm",
+  "description": "AI-powered multi-agent emergency command center coordinating disaster monitoring, inventory allocation, safe routing, and autonomous relief deliveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
